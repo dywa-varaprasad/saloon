@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Luxe Salon</title>
+    <meta name="description"
+        content="Learn about Luxe Salon's commitment to excellence, our experienced team of stylists and aestheticians, and our professional certifications.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-header {
+            padding: 160px 0 80px;
+            background-color: var(--bg-secondary);
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .page-title {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        /* Stats & Trust */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;
+            margin-bottom: 80px;
+        }
+
+        .stat-card {
+            background: var(--card-bg);
+            padding: 40px 20px;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            border: 1px solid var(--border-color);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-family: var(--font-heading);
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .stat-text {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* About Text Grid */
+        .about-story {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 100px;
+        }
+
+        .about-story-img {
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+        }
+
+        /* Team */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .team-card {
+            text-align: center;
+        }
+
+        .team-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            height: 350px;
+        }
+
+        .team-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-smooth);
+        }
+
+        .team-card:hover .team-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .team-info h4 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .team-info p {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        /* Certifications Logocloud */
+        .certifications {
+            background-color: var(--bg-secondary);
+            padding: 60px 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .cert-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px 80px;
+            opacity: 0.6;
+        }
+
+        .cert-item i {
+            font-size: 3rem;
+            color: var(--text-primary);
+        }
+
+        .cert-item span {
+            display: block;
+            margin-top: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .about-story {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="light-mode">
+
+    <!-- Header -->
+    <header class="header" id="header"
+        style="background-color: var(--bg-primary); box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Luxe<span>Salon</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="offers.html">Offers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="book.html" class="btn btn-primary d-none-mobile">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+            <a href="book.html" class="btn btn-primary">Book Now</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container animate-item">
+            <span class="subtitle" style="color:var(--accent); text-transform:uppercase; letter-spacing:2px;">Our
+                Story</span>
+            <h1 class="page-title">Elevating Beauty</h1>
+            <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">Dedicated to providing
+                unparalleled service and transformative confidence.</p>
+        </div>
+    </section>
+
+    <!-- Trust Stats -->
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card animate-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-text">Years Experience</div>
+            </div>
+            <div class="stat-card animate-item">
+                <div class="stat-number">5K+</div>
+                <div class="stat-text">Happy Clients</div>
+            </div>
+            <div class="stat-card animate-item">
+                <div class="stat-number">12</div>
+                <div class="stat-text">Expert Stylists</div>
+            </div>
+            <div class="stat-card animate-item">
+                <div class="stat-number">4.9</div>
+                <div class="stat-text">Avg Rating <i class="fas fa-star"
+                        style="color:var(--accent); font-size:14px; margin-left:5px;"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Story -->
+    <section class="py-100" style="padding-top: 20px;">
+        <div class="container">
+            <div class="about-story">
+                <div class="animate-item">
+                    <span class="subtitle"
+                        style="color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-weight:600;">The
+                        Luxe Standard</span>
+                    <h2 style="font-size: 3rem; margin: 20px 0;">More Than Just a Salon</h2>
+                    <p class="mb-20">Founded in 2011, Luxe Salon was built on a simple premise: beauty services should
+                        be a relaxing, luxurious experience that enhances your natural confidence. From our curated
+                        product lines to our ongoing staff education, every detail is designed with you in mind.</p>
+                    <p class="mb-20">Whether you are preparing for your wedding day or simply taking time for self-care,
+                        our award-winning team is committed to delivering exceptional results.</p>
+                    <div style="margin-top: 30px;">
+                        <img src="https://images.unsplash.com/photo-1556228578-8d89b6acd8fa?w=150"
+                            alt="Founder Signature" style="width:150px; opacity:0.8;">
+                        <p
+                            style="font-family:var(--font-heading); font-style:italic; font-size:1.2rem; margin-top:10px;">
+                            Elena Rossi, Master Stylist & Founder</p>
+                    </div>
+                </div>
+                <div class="animate-item">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bfc17484d20?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Salon Interior Beautiful" class="about-story-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-100 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-60 animate-item">
+                <span class="subtitle">Meet The Experts</span>
+                <h2 class="title">Our Creative Team</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card animate-item">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Elena Rossi - Lead Stylist">
+                    </div>
+                    <div class="team-info">
+                        <h4>Elena Rossi</h4>
+                        <p>Master Stylist & Colorist</p>
+                        <div class="social-links" style="display: flex; justify-content: center; gap: 10px;">
+                            <a href="#"
+                                style="background:transparent; color:var(--text-primary); border:1px solid var(--border-color);"><i
+                                    class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card animate-item">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1579983926775-80252b412b19?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Marco Viti - Senior Barber">
+                    </div>
+                    <div class="team-info">
+                        <h4>Marco Viti</h4>
+                        <p>Senior Barber & Men's Specialist</p>
+                        <div class="social-links" style="display: flex; justify-content: center; gap: 10px;">
+                            <a href="#"
+                                style="background:transparent; color:var(--text-primary); border:1px solid var(--border-color);"><i
+                                    class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card animate-item">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Sarah Jenkins - Lead Esthetician">
+                    </div>
+                    <div class="team-info">
+                        <h4>Sarah Jenkins</h4>
+                        <p>Lead Esthetician</p>
+                        <div class="social-links" style="display: flex; justify-content: center; gap: 10px;">
+                            <a href="#"
+                                style="background:transparent; color:var(--text-primary); border:1px solid var(--border-color);"><i
+                                    class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card animate-item">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Chloe Kim - MUA">
+                    </div>
+                    <div class="team-info">
+                        <h4>Chloe Kim</h4>
+                        <p>Bridal Makeup Artist</p>
+                        <div class="social-links" style="display: flex; justify-content: center; gap: 10px;">
+                            <a href="#"
+                                style="background:transparent; color:var(--text-primary); border:1px solid var(--border-color);"><i
+                                    class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications">
+        <div class="container text-center">
+            <h3
+                style="font-family:var(--font-body); font-weight:600; font-size:1.1rem; color:var(--text-secondary); margin-bottom:40px; text-transform:uppercase; letter-spacing:2px;">
+                Certified Partners & Products</h3>
+            <div class="cert-grid animate-item">
+                <div class="cert-item text-center">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>Trained Color Masters</span>
+                </div>
+                <div class="cert-item text-center">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Organic Certified Products</span>
+                </div>
+                <div class="cert-item text-center">
+                    <i class="fa-solid fa-award"></i>
+                    <span>Top Rated Salon 2025</span>
+                </div>
+                <div class="cert-item text-center">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Cruelty-Free Brand Partners</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo mb-20">Luxe<span>Salon</span></a>
+                <p>Premium beauty and hair services.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Working Hours</h3>
+                <ul class="hours-list">
+                    <li><span>Mon - Fri:</span> <span>9 AM - 8 PM</span></li>
+                    <li><span>Saturday:</span> <span>10 AM - 6 PM</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Luxe Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof gsap !== 'undefined') {
+                gsap.from('.page-title', { opacity: 0, y: 30, duration: 1, ease: 'power3.out' });
+
+                gsap.utils.toArray('.animate-item').forEach((el, i) => {
+                    gsap.from(el, {
+                        scrollTrigger: {
+                            trigger: el,
+                            start: "top 85%"
+                        },
+                        y: 40,
+                        opacity: 0,
+                        duration: 0.8,
+                        ease: "power2.out",
+                        delay: i * 0.1
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

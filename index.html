@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Salon - Look Your Best. Feel Confident.</title>
+    <meta name="description" content="Premium professional hair & beauty salon offering world-class services to make you look and feel your absolute best.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light-mode">
+    
+    <!-- Header / Nav -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Luxe<span>Salon</span></a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="offers.html">Offers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="book.html" class="btn btn-primary d-none-mobile">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+            <a href="book.html" class="btn btn-primary">Book Now</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="overlay"></div>
+            <!-- Using unsplash image for premium look -->
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Salon Interior" class="hero-img">
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Look Your Best.<br>Feel Confident.</h1>
+            <p class="hero-subtitle">Experience luxury hair and beauty services tailored to enhance your natural perfection.</p>
+            <div class="hero-cta">
+                <a href="book.html" class="btn btn-primary btn-lg">Book Appointment</a>
+                <a href="services.html" class="btn btn-outline btn-lg">Explore Services</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <p>Scroll to explore</p>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Services -->
+    <section class="services-preview py-100" id="services">
+        <div class="container">
+            <div class="section-header text-center mb-60">
+                <span class="subtitle">Our Expertise</span>
+                <h2 class="title">Popular Services</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10f5e42?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Haircut Styling" loading="lazy">
+                        <div class="service-price">$45+</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Precision Styling</h3>
+                        <p>Expert haircuts, blowouts, and professional styling tailored to your face shape and lifestyle.</p>
+                        <a href="book.html?service=haircut" class="btn btn-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1516975080661-46bacece8049?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Skin Treatment" loading="lazy">
+                        <div class="service-price">$85+</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Skin Treatments</h3>
+                        <p>Rejuvenating facials and advanced skin therapies using premium, globally sourced products.</p>
+                        <a href="book.html?service=facial" class="btn btn-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bridal Makeup" loading="lazy">
+                        <div class="service-price">$150+</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Bridal & Party</h3>
+                        <p>Flawless, long-lasting makeup applications for your most important special occasions.</p>
+                        <a href="book.html?service=makeup" class="btn btn-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-60">
+                <a href="services.html" class="btn btn-outline">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner / Offer -->
+    <section class="offer-banner">
+        <div class="container offer-container">
+            <div class="offer-content">
+                <h2>First Time Visit?</h2>
+                <p>Get 20% off your first hair coloring or facial treatment. Experience the ultimate pampering session.</p>
+                <div class="countdown" id="countdown">
+                    <div class="time-box"><span id="days">00</span><small>Days</small></div>
+                    <div class="time-box"><span id="hours">00</span><small>Hrs</small></div>
+                    <div class="time-box"><span id="minutes">00</span><small>Min</small></div>
+                    <div class="time-box"><span id="seconds">00</span><small>Sec</small></div>
+                </div>
+                <a href="book.html?promo=FIRST20" class="btn btn-primary">Claim Offer Now</a>
+            </div>
+            <div class="offer-image">
+                <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Special Offer" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials py-100 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-60">
+                <span class="subtitle">Client Love</span>
+                <h2 class="title">What They Say</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonial-track">
+                    <!-- Review 1 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely amazing experience! The staff is so professional, and my hair has never looked better. Highly recommend Luxe Salon."</p>
+                        <div class="client-info">
+                            <div class="client-avatar">EM</div>
+                            <div>
+                                <h4>Emily M.</h4>
+                                <span>Regular Client</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"I booked them for my bridal makeup and they delivered exactly what I asked for. The makeup lasted all day and looked stunning in photos."</p>
+                        <div class="client-info">
+                            <div class="client-avatar">SJ</div>
+                            <div>
+                                <h4>Sarah J.</h4>
+                                <span>Bride</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Best skin treatment in town. The ambiance is so relaxing, and the aestheticians really know their stuff. I'm glowing!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar">DK</div>
+                            <div>
+                                <h4>David K.</h4>
+                                <span>Skin Care Client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo mb-20">Luxe<span>Salon</span></a>
+                <p>Premium beauty and hair services designed to elevate your style and confidence.</p>
+                <div class="social-links mt-20">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, City Center, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:hello@luxesalon.com">hello@luxesalon.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Working Hours</h3>
+                <ul class="hours-list">
+                    <li><span>Mon - Fri:</span> <span>9:00 AM - 8:00 PM</span></li>
+                    <li><span>Saturday:</span> <span>10:00 AM - 6:00 PM</span></li>
+                    <li><span>Sunday:</span> <span>Closed</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Luxe Salon. All Rights Reserved. Built for professionals.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Book Button (Mobile) -->
+    <div class="sticky-book-mobile">
+        <a href="book.html" class="btn btn-primary w-100">Book Appointment</a>
+    </div>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

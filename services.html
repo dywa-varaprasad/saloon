@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Luxe Salon</title>
+    <meta name="description"
+        content="Explore our premium salon services including precision haircuts, bridal makeup, revitalizing facials, and luxury spa treatments.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-header {
+            padding: 160px 0 80px;
+            background-color: var(--bg-secondary);
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .page-title {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .service-category {
+            margin-bottom: 80px;
+        }
+
+        .category-title {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .category-title::before,
+        .category-title::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            background-color: var(--border-color);
+        }
+
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-list-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            transition: all var(--transition-fast);
+        }
+
+        .service-list-item:hover {
+            box-shadow: var(--card-shadow);
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .service-list-info {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .service-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .service-list-header h4 {
+            font-size: 1.25rem;
+            margin: 0;
+        }
+
+        .service-list-header .price {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        .service-list-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+        }
+
+        .service-img-thumb {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body class="light-mode">
+
+    <!-- Header -->
+    <header class="header" id="header"
+        style="background-color: var(--bg-primary); box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Luxe<span>Salon</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="offers.html">Offers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="book.html" class="btn btn-primary d-none-mobile">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+            <a href="book.html" class="btn btn-primary">Book Now</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container animate-up">
+            <span class="subtitle" style="color:var(--accent); text-transform:uppercase; letter-spacing:2px;">Our
+                Expertise</span>
+            <h1 class="page-title">Salon Services</h1>
+            <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">Indulge in our comprehensive
+                range of high-end salon and spa services completely tailored to you.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-100">
+        <div class="container">
+
+            <!-- Category: Hair -->
+            <div class="service-category">
+                <h3 class="category-title">Hair & Styling</h3>
+                <div class="services-list">
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10f5e42?w=150" alt="Haircut"
+                            class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Women's Precision Haircut</h4>
+                                <span class="price">$65+</span>
+                            </div>
+                            <p class="service-list-desc">Consultation, wash, luxury cut, and signature blowout styling.
+                            </p>
+                            <a href="book.html?service=haircut-womens" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=150" alt="Beard Trim"
+                            class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Men's Cut & Beard Trim</h4>
+                                <span class="price">$45</span>
+                            </div>
+                            <p class="service-list-desc">Classic or modern cut combined with hot towel beard detailing.
+                            </p>
+                            <a href="book.html?service=haircut-mens" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=150" alt="Hair Spa"
+                            class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Luxury Hair Spa</h4>
+                                <span class="price">$80</span>
+                            </div>
+                            <p class="service-list-desc">Deep conditioning treatment including scalp massage and steam
+                                therapy.</p>
+                            <a href="book.html?service=hair-spa" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=150"
+                            alt="Hair Coloring" class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Balayage / Color Correction</h4>
+                                <span class="price">$180+</span>
+                            </div>
+                            <p class="service-list-desc">Custom freehand highlights and glossing for a sunkissed finish.
+                            </p>
+                            <a href="book.html?service=hair-color" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Face & Body -->
+            <div class="service-category">
+                <h3 class="category-title">Skin & Body</h3>
+                <div class="services-list">
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1516975080661-46bacece8049?w=150" alt="Facial"
+                            class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Signature Glow Facial</h4>
+                                <span class="price">$95</span>
+                            </div>
+                            <p class="service-list-desc">60-minute deep cleanse, exfoliation, extraction, and hydration
+                                mask.</p>
+                            <a href="book.html?service=facial" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1570174006380-04149b2cddbf?w=150"
+                            alt="Skin Treatment" class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Anti-Aging Skin Therapy</h4>
+                                <span class="price">$140</span>
+                            </div>
+                            <p class="service-list-desc">Advanced collagen-boosting treatment with LED light therapy.
+                            </p>
+                            <a href="book.html?service=skin-treatment" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Makeup -->
+            <div class="service-category">
+                <h3 class="category-title">Bridal & Event Makeup</h3>
+                <div class="services-list">
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=150"
+                            alt="Bridal Makeup" class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Bridal Makeup Package</h4>
+                                <span class="price">$350</span>
+                            </div>
+                            <p class="service-list-desc">Includes trial run, day-of HD airbrush makeup, and hair
+                                styling.</p>
+                            <a href="book.html?service=bridal-makeup" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                    <!-- Item -->
+                    <div class="service-list-item animate-up">
+                        <img src="https://images.unsplash.com/photo-1512413316925-fd4b2d4c107e?w=150" alt="Event Makeup"
+                            class="service-img-thumb">
+                        <div class="service-list-info">
+                            <div class="service-list-header">
+                                <h4>Party & Event Glam</h4>
+                                <span class="price">$120</span>
+                            </div>
+                            <p class="service-list-desc">Full face glam session including complimentary faux lashes.</p>
+                            <a href="book.html?service=party-makeup" class="btn-link">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-60">
+                <p class="mb-20 text-secondary"><em>* All prices are base levels and may vary depending on hair length
+                        and thickness.</em></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo mb-20">Luxe<span>Salon</span></a>
+                <p>Premium beauty and hair services.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Working Hours</h3>
+                <ul class="hours-list">
+                    <li><span>Mon - Fri:</span> <span>9 AM - 8 PM</span></li>
+                    <li><span>Saturday:</span> <span>10 AM - 6 PM</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Luxe Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // Additional service page specific animations
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof gsap !== 'undefined') {
+                gsap.from('.page-title', { opacity: 0, y: 30, duration: 1, ease: 'power3.out' });
+
+                gsap.utils.toArray('.animate-up').forEach((el, i) => {
+                    gsap.from(el, {
+                        scrollTrigger: {
+                            trigger: el,
+                            start: "top 90%"
+                        },
+                        y: 40,
+                        opacity: 0,
+                        duration: 0.8,
+                        ease: "power2.out"
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
